@@ -20,7 +20,7 @@ This project was created as a deep-dive into Linux operating system architecture
 | Architecture | x86_64 |
 | Distribution format | Bootable ISO |
 
-> The ISO for testing will be uploaded soon.
+> (https://drive.google.com/file/d/1vcPNWjZetuS9_S90PJ_hVZWE1bbAEeIl/view?usp=sharing)
 
 ## Usage (to be expanded)
 
