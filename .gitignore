@@ -1,0 +1,22 @@
+# Linux Kernel & Busybox source/archives
+linux-*/
+busybox-*/
+*.tar.*
+*.xz
+*.bz2
+
+# Build outputs & binaries
+*.iso
+*.cpio.gz
+iso_root/
+hello
+rootfs/bin/hello
+rootfs/bin/busybox
+rootfs/sbin/
+rootfs/usr/
+rootfs/linuxrc
+
+# Editor & temp files
+*.o
+.DS_Store
+.vscode/

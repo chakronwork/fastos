@@ -1,0 +1,5 @@
+#!/bin/sh
+echo "Shutting down system cleanly..."
+sync
+umount -a -r
+poweroff -f

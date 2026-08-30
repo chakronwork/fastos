@@ -1,0 +1,5 @@
+#!/bin/sh
+echo "Rebooting system cleanly..."
+sync
+umount -a -r
+reboot -f
